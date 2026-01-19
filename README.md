@@ -30,7 +30,7 @@ stock-dash-master/
 
 ## ⚙️ Installation & Setup
 1. Clone the repository
-git clone https://github.com/your-username/stock-dash-master.git
+git clone https://github.com/ChakradharReddy003/stock-dash-master.git
 cd stock-dash-master
 
 2. Install dependencies
